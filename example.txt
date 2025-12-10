@@ -1,0 +1,1 @@
+$tApi->devices()->get_functions($device_ext_id)
